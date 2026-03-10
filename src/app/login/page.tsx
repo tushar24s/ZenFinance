@@ -776,10 +776,6 @@ export default function LoginPage() {
             {formNotice}
           </p>
         ) : null}
-
-        <p className="mt-4 text-xs text-[color:var(--muted)]">
-          If OTP is not arriving, configure Supabase email templates to send OTP codes instead of magic links.
-        </p>
       </div>
     </div>
   );
