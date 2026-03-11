@@ -2,6 +2,8 @@
 
 ZenFinance is a modern personal finance manager built with Next.js, TypeScript, Supabase, and a custom glass/linear UI. It combines server-backed finance data with client-local planning and habit features, giving you a single workspace for transactions, budgets, salary planning, subscriptions, loans, and spending insights.
 
+# Live website - https://zen-finance-flax.vercel.app
+
 The project is designed around three goals:
 
 - clarity: fast access to balances, recent activity, trends, and category-level spend
